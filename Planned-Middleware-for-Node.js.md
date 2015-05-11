@@ -1,0 +1,2 @@
+- Passport.js
+- [OAuth2orize](https://github.com/jaredhanson/oauth2orize)
