@@ -2,6 +2,7 @@
 ## /api/v0.1/users/
 ### GET /api/v0.1/users/
 Gets a list of all users in this format:
+
     {
         "user1": {
             "id": 1,
@@ -12,6 +13,7 @@ Gets a list of all users in this format:
             "groups": [1]
         }
     }
+
 ### POST /api/v0.1/users/
 Error, use the registration system instead.
 
@@ -24,8 +26,11 @@ Error, if you delete all users then your own account will be broken.
 ## /api/v0.1/threads/
 ### GET /api/v0.1/threads/
 Gets a brief list of all posts, or posts between ?min and ?max, e.g.
+
     /api/v0.1/posts/?min=10&max=30
+
 In the format:
+
     {
         "post1": {
             "id": 1,
@@ -35,6 +40,7 @@ In the format:
             "lastPost": 43
         }
     }
+
 ### POST /api/v0.1/threads/
 Adds a new thread with the specified parameters.
 
@@ -47,6 +53,7 @@ Deletes **every** thread.
 ## /api/v0.1/threads/:id
 ### GET /api/v0.1/threads/:id
 Gets the specified thread in full detail, plus replies between min and max.
+
     {
         "firstPost": {
             "id": 412,
