@@ -1,3 +1,4 @@
 - Passport.js
 - [node_acl](https://github.com/OptimalBits/node_acl)
 - Express.js
+- [node-recaptcha](https://github.com/mirhampt/node-recaptcha)
