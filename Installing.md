@@ -8,5 +8,6 @@ Done!
 On other distributions:
 - Install Python 3.
 
+
     sudo pip install Django djangorestframework django-guardian
     sudo pip install --upgrade git+git://github.com/sunscrapers/djoser
