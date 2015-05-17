@@ -3,16 +3,24 @@
 ### GET /api/v0.1/users/
 Gets a list of all users in this format:
 
-    {
-        "user1": {
+    [
+        {
             "id": 1,
-            "groups": [1, 2, 3]
-        },
-        "user2": {
-            "id": 2,
-            "groups": [1]
+            "username": "admin",
+            "posts": [
+                1,
+                2
+            ]
         }
-    }
+        {
+            "id": 2,
+            "username": "test",
+            "posts": [
+                3,
+                4
+            ]
+        }
+    ]
 
 ### POST /api/v0.1/users/
 Error, use the registration system instead.
