@@ -101,6 +101,32 @@ Gets all replies to topic :id, in format:
         }
     ]
 
+### POST /api/v0.1/topics/:id/replies/
+Adds new reply.
+
+    {
+        "contents": "Message"
+    }
+
+## /api/v0.1/posts/:id/
+### GET /api/v0.1/posts/:id/
+Gets post by ID.
+
+    {
+        "id": 104,
+        "author": 1,
+        "author_name": "admin",
+        "contents": "Test",
+        "post_date": "2015-05-17T15:15:15.555555Z",
+        "edit_date": null,
+        "reply_to": 1
+    }
+
+### PUT /api/v0.1/posts/:id/
+Edits the post by ID, provided you have change_post permission. Same params at POST /api/v0.1/topics/:id/replies/
+
+### DELETE /api/v0.1/posts/:id/
+Deletes post by ID.
 
 # Note
 If ?limit and ?offset are specified, the list ([]) will be found in a slightly different place:
