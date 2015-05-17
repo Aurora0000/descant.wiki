@@ -6,7 +6,7 @@ On Debian/Ubuntu:
 
 Done!
 On other distributions:
-- Install Python 3.
+Install Python 3.
 
 
     sudo pip install Django djangorestframework django-guardian
