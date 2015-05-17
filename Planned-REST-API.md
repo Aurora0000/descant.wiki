@@ -33,21 +33,27 @@ Error, if you delete all users then your own account will be broken.
 
 ## /api/v0.1/topics/
 ### GET /api/v0.1/topics/
-Gets a brief list of all posts, or posts between ?min and ?max, e.g.
+Gets a brief list of all posts, or ?limit posts offset ?offset from the 1st item e.g.
 
-    /api/v0.1/posts/?min=10&max=30
+    /api/v0.1/posts/?limit=50&offset=100
 
 In the format:
 
-    {
-        "post1": {
+    [
+        {
             "id": 1,
-            "title": "Example Post",
-            "replyCount": 54,
-            "viewCount": 643,
-            "lastPost": 43
+            "title": "Test",
+            "tag_ids": [
+                1
+            ],
+            "author": 1,
+            "author_name": "admin",
+            "contents": "Hi!",
+            "post_date": "2015-05-17T15:15:15.555555Z",
+            "edit_date": null,
+            "reply_count": 6
         }
-    }
+    ]
 
 ### POST /api/v0.1/topics/
 Adds a new topic with the specified parameters.
@@ -58,24 +64,36 @@ Error, can't bulk-edit topics.
 ### DELETE /api/v0.1/topics/
 Deletes **every** topic.
 
-## /api/v0.1/topics/:id
-### GET /api/v0.1/topics/:id
-Gets the specified topic in full detail, plus replies between min and max.
+## /api/v0.1/topics/:id/
+### GET /api/v0.1/topics/:id/
+Gets the specified topic in full detail (same format as /api/v0.1/topics/ but without the surrounding [], and only 1 value will be returned)
 
+## /api/v0.1/topics/:id/replies/
+Gets all replies to topic :id, in format:
+
+[
     {
-        "firstPost": {
-            "id": 412,
-            "title": "Example Topic",
-            "contents": "Blah, blah, blah, blah, blaaaaaaah.",
-            "authorID": 4,
-            "authorName": "Alice"
-        },
-        "replies": [
-            "reply1": {
-                "id": 414, 
-                "contents": "Blah to you too!",
-                "authorID": 7,
-                "authorName": "Bob"
-            }
-        ]
+        "id": 104,
+        "author": 1,
+        "author_name": "admin",
+        "contents": "test",
+        "post_date": "2015-05-17T15:15:15.555555Z",
+        "edit_date": null,
+        "reply_to": 1
     }
+]
+
+
+# Note
+If ?limit and ?offset are specified, the list ([]) will be found in a slightly different place:
+
+{
+     "count": 1,
+     "next": null,
+     "previous": null,
+     "result": [
+
+     ]
+}
+
+The contents of that list will be as described previously.
