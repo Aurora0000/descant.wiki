@@ -5,6 +5,8 @@ On Debian/Ubuntu:
     sudo pip install --upgrade git+git://github.com/sunscrapers/djoser
 
 Done!
+
+
 On other distributions:
 Install Python 3.
 
