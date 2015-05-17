@@ -23,7 +23,7 @@ Gets a list of all users in this format:
     ]
 
 ### POST /api/v0.1/users/
-Error, use the registration system instead.
+Error, use /api/auth/register/
 
 ### PUT /api/v0.1/users/
 Error, why would you want to replace all users?
@@ -58,6 +58,14 @@ In the format:
 ### POST /api/v0.1/topics/
 Adds a new topic with the specified parameters.
 
+    {
+        "title": "Title",
+        "contents": "Message",
+        "tag_ids": [
+            1
+        ]
+    } 
+
 ### PUT /api/v0.1/topics/
 Error, can't bulk-edit topics.
 
@@ -68,7 +76,17 @@ Deletes **every** topic.
 ### GET /api/v0.1/topics/:id/
 Gets the specified topic in full detail (same format as /api/v0.1/topics/ but without the surrounding [], and only 1 value will be returned)
 
+### POST /api/v0.1/topics/:id/
+Error
+
+### PUT /api/v0.1/topics/:id/
+Edits the topic (provided you have permissions). Takes same parameters as POST /api/v0.1/topics/.
+
+### DELETE /api/v0.1/topics/:id/
+Deletes the topic.
+
 ## /api/v0.1/topics/:id/replies/
+### GET /api/v0.1/topics/:id/replies/
 Gets all replies to topic :id, in format:
 
     [
