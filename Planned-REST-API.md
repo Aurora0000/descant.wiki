@@ -71,29 +71,29 @@ Gets the specified topic in full detail (same format as /api/v0.1/topics/ but wi
 ## /api/v0.1/topics/:id/replies/
 Gets all replies to topic :id, in format:
 
-[
-    {
-        "id": 104,
-        "author": 1,
-        "author_name": "admin",
-        "contents": "test",
-        "post_date": "2015-05-17T15:15:15.555555Z",
-        "edit_date": null,
-        "reply_to": 1
-    }
-]
+    [
+        {
+            "id": 104,
+            "author": 1,
+            "author_name": "admin",
+            "contents": "test",
+            "post_date": "2015-05-17T15:15:15.555555Z",
+            "edit_date": null,
+            "reply_to": 1
+        }
+    ]
 
 
 # Note
 If ?limit and ?offset are specified, the list ([]) will be found in a slightly different place:
 
-{
-     "count": 1,
-     "next": null,
-     "previous": null,
-     "result": [
+    {
+        "count": 1,
+        "next": null,
+        "previous": null,
+        "result": [
 
-     ]
-}
+        ]
+    }
 
 The contents of that list will be as described previously.
