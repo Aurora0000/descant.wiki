@@ -2,7 +2,7 @@ On Debian/Ubuntu:
 
     sudo apt-get install python3 python3-django
     sudo pip3 install djangorestframework django-guardian
-    sudo pip3 install --upgrade git+git://github.com/sunscrapers/djoser
+    sudo pip3 install --upgrade git+git://github.com/sunscrapers/djoser@c54d9f5998a9b542d31b74594acc863cbc01b9ae
 
 Done!
 
@@ -12,7 +12,7 @@ Install Python 3.
 
 
     sudo pip3 install Django djangorestframework django-guardian
-    sudo pip3 install --upgrade git+git://github.com/sunscrapers/djoser
+    sudo pip3 install --upgrade git+git://github.com/sunscrapers/djoser@c54d9f5998a9b542d31b74594acc863cbc01b9ae
 
 Pip 3 may be named something different (like `pip-3.4`) on other operating systems.
 
