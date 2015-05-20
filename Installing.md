@@ -1,6 +1,6 @@
 On Debian/Ubuntu:
 
-    sudo apt-get install python3
+    sudo apt-get install python3 python3-pip
     sudo pip3 install django djangorestframework django-guardian
     sudo pip3 install --upgrade git+git://github.com/sunscrapers/djoser@c54d9f5998a9b542d31b74594acc863cbc01b9ae
 
@@ -8,7 +8,8 @@ Done!
 
 
 On other distributions:
-Install Python 3.
+
+Install Python 3 and Pip.
 
 
     sudo pip3 install django djangorestframework django-guardian
