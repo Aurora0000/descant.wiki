@@ -1,4 +1,4 @@
-On Debian/Ubuntu:
+# On Debian/Ubuntu
 
     sudo apt-get install python3 python3-pip
     sudo pip3 install django djangorestframework django-guardian
@@ -7,7 +7,7 @@ On Debian/Ubuntu:
 Done!
 
 
-On other distributions:
+# On other distributions
 
 Install Python 3 and Pip.
 
@@ -24,3 +24,16 @@ Then, you must extract Descant somewhere, then move your command prompt to that 
     sudo python3 ./manage.py runserver
 
 Descant will then be running at `http://localhost:8000`.
+
+# OpenShift
+Clone this repository, then let OpenShift work its magic. Then, do this, using `rhc ssh`.
+
+    cd app-root/runtime/repo
+    mkdir wsgi
+    cp manage.py wsgi/application
+    mv forums wsgi/forums
+    mv wsgi/descant
+    mv manage.py wsgi/manage.py
+    mv static wsgi/static
+
+Then, restart your OpenShift instance.
