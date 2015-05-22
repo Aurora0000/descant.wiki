@@ -33,7 +33,8 @@ Then, restart your OpenShift instance.
 
 # Running
 **If you're using OpenShift, don't bother with this!**
-Then, you must extract Descant somewhere, then move your command prompt to that directory.
+
+In the descant directory, run these commands:
 
     sudo python3 ./manage.py makemigrations
     sudo python3 ./manage.py migrate
