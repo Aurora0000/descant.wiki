@@ -32,7 +32,7 @@ Clone this repository, then let OpenShift work its magic. Then, do this, using `
 Then, restart your OpenShift instance.
 
 # Running
-** If you're using OpenShift, don't bother with this! **
+**If you're using OpenShift, don't bother with this!**
 Then, you must extract Descant somewhere, then move your command prompt to that directory.
 
     sudo python3 ./manage.py makemigrations
