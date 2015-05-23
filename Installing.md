@@ -37,7 +37,7 @@ Firstly, you need to install docker (rather obviously). Then, download the repos
     docker build -t descant_img .
     docker run --name descant_instance -p 8000:8000 -it descant_img
 
-Descant will then be running on localhost:8000.
+Descant will then be running on `localhost:8000`.
 
 # Running
 **If you're using OpenShift, don't bother with this!**
