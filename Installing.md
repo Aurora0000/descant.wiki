@@ -31,6 +31,14 @@ Clone this repository, then let OpenShift work its magic. Then, do this, using `
 
 Then, restart your OpenShift instance.
 
+# Installing Using Docker
+Firstly, you need to install docker (rather obviously). Then, download the repository (or just the Dockerfile, it doesn't really matter). Then, execute this:
+
+    docker build -t descant_img .
+    docker run --name descant_instance -p 8000:8000 -it descant_img
+
+Descant will then be running on localhost:8000.
+
 # Running
 **If you're using OpenShift, don't bother with this!**
 
