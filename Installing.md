@@ -35,9 +35,9 @@ Then, restart your OpenShift instance.
 Firstly, you need to install docker (rather obviously). Then, download the repository (or just the Dockerfile, it doesn't really matter). Then, execute this:
 
     docker build -t descant_img .
-    docker run --name descant_instance -p 8000:8000 -it descant_img
+    docker run --name descant_instance -p 8001:8001 -it descant_img
 
-Descant will then be running on `localhost:8000`.
+Descant will then be running on `localhost:8001`.
 
 # Running
 **If you're using OpenShift, don't bother with this!**
