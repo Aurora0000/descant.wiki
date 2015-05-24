@@ -31,11 +31,10 @@ Clone this repository, then let OpenShift work its magic. Then, do this, using `
 
 Then, restart your OpenShift instance.
 
-# Installing Using Docker
-Firstly, you need to install docker (rather obviously). Then, download the repository (or just the Dockerfile, it doesn't really matter). Then, execute this:
+# Installing Using Vagrant
+Firstly, you need to install Docker and Vagrant (rather obviously). Then, download the repository and execute this:
 
-    docker build -t descant_img .
-    docker run --name descant_instance -p 8001:8001 -it descant_img
+    vagrant up --provider=docker
 
 Descant will then be running on `localhost:8001`.
 
