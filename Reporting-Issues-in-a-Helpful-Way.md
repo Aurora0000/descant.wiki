@@ -13,7 +13,7 @@ I tried to create a post containing this:
     
     Hello, world!
 
-The tags input box recognised the tags I selected, and the topic was `Hello!`. I received an alert box saying "`Error posting topic!`".
+    The tags input box recognised the tags I selected, and the topic was `Hello!`. I received an alert box saying    "`Error posting topic!`".
 
 **Bad:**
 POST BOX NOT WORKING!!!!!!1
