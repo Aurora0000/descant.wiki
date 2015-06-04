@@ -33,6 +33,11 @@ Error, if you delete all users then your own account will be broken.
 
 ## /api/v0.1/topics/
 ### GET /api/v0.1/topics/
+#### Synonyms
+- GET /api/v0.1/topics/newest/ (ordered by most recent topic)
+- GET /api/v0.1/topics/newestreplies/ (ordered like a typical forum, where replies cause topics to go to the top)
+
+
 Gets a brief list of all posts, or ?limit posts offset ?offset from the 1st item e.g.
 
     /api/v0.1/posts/?limit=50&offset=100
