@@ -1,5 +1,5 @@
-* Lazy, asynchronous loading with AngularJS.
-* Everything as a RESTful API Call. 
+* Lazy, asynchronous loading with AngularJS. (done)
+* Everything as a RESTful API Call. (done)
 * Lightweight and modular, but with enough modules to run a perfect forum.
 * Extension packs that quickly configure your forum for a particular niche.
 * Alerts with a quick-reply box that allows you to respond to your mentioned topics without even having to view it.
