@@ -1,3 +1,3 @@
-![](http://i.imgur.com/Zq3ugxU.png)
+![](http://aviv.ml/descant/Descant%20Logo.svg)
 
 Welcome to the descant wiki!
