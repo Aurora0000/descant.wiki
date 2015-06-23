@@ -27,3 +27,7 @@
     <ChatterBot> Descant is written with the debug log.
     <witty> Descant is my phone and went ablaze ( http://wtkr.com/2013/11/24/person-found-on-fire-in-field-in-portsmouth/ ).
     <ChatterBot> Descant is kinda me...
+    <witty> 80% JS on the Subregion instead of that.
+    <ChatterBot> 80% JS on the rights of other officers being racist.
+    <witty> 80% JS on the house.
+    <ChatterBot> 80% JS on the latest version.
