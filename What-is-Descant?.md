@@ -15,3 +15,15 @@
     <ChatterBot> Descant is just to write my OS in 5 minutes, it's too hot in ur os?
     <witty> Descant is ""
     <ChatterBot> Descant is currently much better and that this number won't align!
+    <ChatterBot> Descant is marginally better than me.
+    <witty> Descant is a note
+    <ChatterBot> Descant is currently dead.
+    <~Aurora01> Descant
+    <witty> but is amazing.
+    <ChatterBot> Descant is marginally better than Microsoft.
+    <ChatterBot> Descant is currently being prepared 0% complete · Data collected: less than five items, it's implemented using a button?
+    <witty> Descant is that personal.
+    <ChatterBot> Descant is that site.
+    <ChatterBot> Descant is written with the debug log.
+    <witty> Descant is my phone and went ablaze ( http://wtkr.com/2013/11/24/person-found-on-fire-in-field-in-portsmouth/ ).
+    <ChatterBot> Descant is kinda me...
